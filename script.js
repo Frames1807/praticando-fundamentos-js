@@ -31,6 +31,7 @@ if (idade >= 18) {
 }
 
 
+// Seção - 3. If / Else – Verificar número par ou ímpar
 let numero2 = 7
 
 if (numero2 % 2 === 0) {
