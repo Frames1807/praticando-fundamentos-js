@@ -1,94 +1,89 @@
-@import url('https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
 
 :root {
-    --cor-body: #eaeeee;
-    --cor-1: #c7f4e9cf;
-    --cor-2: #cbe6f8cf;
-    --cor-3: #aacdf2cf;
-    --cor-4: #8caaf1cf;
-    --cor-5: #c4bef6cf;
-    --cor-6: #ecbdf8cf;
-    --cor-7: #f5d7e7cf;
-    --cor-8: #f5c1b1cf;
-    --cor-9: #f7dda0cf;
-     --cor-10: #f5f571cf;
-  
+  --cor-body: #eaeeee;
+  --cor-1: #c7f4e9cf;
+  --cor-2: #cbe6f8cf;
+  --cor-3: #aacdf2cf;
+  --cor-4: #8caaf1cf;
+  --cor-5: #c4bef6cf;
+  --cor-6: #ecbdf8cf;
+  --cor-7: #f5d7e7cf;
+  --cor-8: #f5c1b1cf;
+  --cor-9: #f7dda0cf;
+  --cor-10: #f5f571cf;
 }
 
 * {
-    /* margin: 0;
+  /* margin: 0;
     padding: 0; */
 }
 
 body {
-    background-color: var(--cor-body);
-   padding: 1rem;
-font-family: "Inter", sans-serif;
+  background-color: var(--cor-body);
+  padding: 1rem;
+  font-family: "Inter", sans-serif;
 }
 
 main {
-    margin-left: 3rem;
-    margin-right: 3rem;
-    
+  margin-left: 3rem;
+  margin-right: 3rem;
 }
 
 section {
-    padding: 1rem;
-    margin-bottom: 1.3rem;
-    border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1.3rem;
+  border-radius: 10px;
 }
 
 #titulo-header {
-     color: rgb(50, 88, 90);
-    font-size: 2.2rem;
-    line-height: 1.3;
-    text-align:justify;
-    margin-bottom: 3rem;
-  
+  color: rgb(50, 88, 90);
+  font-size: 2.2rem;
+  line-height: 1.3;
+  text-align: justify;
+  margin-bottom: 3rem;
 }
 
-
-
 .resultado {
-    color: rgb(68, 68, 249);
+  color: rgb(68, 68, 249);
 }
 
 #verificador-de-numeros {
-    background-color: var(--cor-1);
+  background-color: var(--cor-1);
 }
 
 #verificar-maioridade {
-    background-color: var(--cor-2);
+  background-color: var(--cor-2);
 }
 
 #verifica-impar-par {
-    background-color: var(--cor-3);
+  background-color: var(--cor-3);
 }
 
 #comparar-numeros {
-    background-color: var(--cor-4);
+  background-color: var(--cor-4);
 }
 
 #classificação-nota {
-    background-color: var(--cor-5);
+  background-color: var(--cor-5);
 }
 
 #if-encadeado {
-    background-color: var(--cor-6);
+  background-color: var(--cor-6);
 }
 
 #calculadora-simples {
-background-color: var(--cor-7);
+  background-color: var(--cor-7);
 }
 
 #dia-semana {
-background-color: var(--cor-8);
+  background-color: var(--cor-8);
 }
 
 #multiplos {
-    background-color:var(--cor-9) ;
+  background-color: var(--cor-9);
 }
 
 #login {
-background-color: var(--cor-10);
+  background-color: var(--cor-10);
 }
